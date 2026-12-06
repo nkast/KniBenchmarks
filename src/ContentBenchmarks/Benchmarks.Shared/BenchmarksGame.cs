@@ -29,6 +29,7 @@ namespace Benchmarks
         ContentLoadComponent _contentLoadComponent;
         ContentThreadLoadComponent _contentThreadLoadComponent;
         ContentMultithreadLoadComponent _contentMultithreadLoadComponent;
+        ContentLoadFromStreamComponent _contentLoadFromStreamComponent;
         DrawStringComponent _drawStringComponent;
 
 
@@ -85,16 +86,20 @@ namespace Benchmarks
             this.Components.Add(_fpsComponent);
 
             _contentLoadComponent = new ContentLoadComponent(this);
-            _contentLoadComponent.Visible = true;
-            this.Components.Add(_contentLoadComponent);
+            _contentLoadComponent.Visible = false;
+            //this.Components.Add(_contentLoadComponent);
 
             _contentThreadLoadComponent = new ContentThreadLoadComponent(this);
-            _contentThreadLoadComponent.Visible = true;
+            _contentThreadLoadComponent.Visible = false;
             //this.Components.Add(_contentThreadLoadComponent);
 
             _contentMultithreadLoadComponent = new ContentMultithreadLoadComponent(this);
-            _contentMultithreadLoadComponent.Visible = true;
+            _contentMultithreadLoadComponent.Visible = false;
             //this.Components.Add(_contentMultithreadLoadComponent);
+
+            _contentLoadFromStreamComponent = new ContentLoadFromStreamComponent(this);
+            _contentLoadFromStreamComponent.Visible = true;
+            this.Components.Add(_contentLoadFromStreamComponent);
 
             base.Initialize();
         }
