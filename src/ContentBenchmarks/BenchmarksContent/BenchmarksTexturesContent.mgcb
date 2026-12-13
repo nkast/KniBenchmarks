@@ -12,6 +12,15 @@
 
 #---------------------------------- Content ---------------------------------#
 
+#begin BenchmarksTextures/mandrill32.png
+/copy:BenchmarksTextures/mandrill32.png
+
+#begin BenchmarksTextures/mandrill64.png
+/copy:BenchmarksTextures/mandrill64.png
+
+#begin BenchmarksTextures/mandrill128.png
+/copy:BenchmarksTextures/mandrill128.png
+
 #begin BenchmarksTextures/Tx1001.png
 /importer:TextureImporter
 /processor:TextureProcessor
